@@ -1,0 +1,17 @@
+# Bot runtime state (order counter, samples, positions) — never commit.
+.bot-state.json
+.bot-state.json.tmp
+*.state.json
+
+# Secrets / environment — the API key lives outside the repo.
+.env
+.env.*
+*.env
+!*.env.example
+
+# Dependencies and logs.
+node_modules/
+*.log
+
+# NOTE: PREDICTED.json is intentionally NOT ignored — the bind receipt
+# must be committed to the repo before submission.
